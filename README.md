@@ -1,3 +1,5 @@
+![Bibata Aurora v1.2](branding/banner-v1.2.png)
+
 # Bibata Aurora 1.2
 
 > The second Aurora set. Same look as [Bibata Aurora](https://github.com/aceburn24/Bibata-Aurora), with new loaders.
