@@ -159,9 +159,17 @@ public static class CursorGen
     // v1.2 badge layout: a smaller arrow with its badge / spinner centred underneath (bottom middle)
     // Proportions measured from the reference: disc radius ~0.69 x arrow height, disc's left edge on the
     // arrow's left edge, disc centre under the arrow's wing tip, disc top touching the arrow's tail.
-    const float BadgeArrowScale = 0.43f;
-    const float BX = 112, BY = 170, BR = 56;   // nudged left/up: reads centred at real cursor size
-    static void BadgeArrow(Graphics g, Theme t) { Body(g, t, true, ArrowPath(BadgeArrowScale)); }
+    // The arrow is drawn ON TOP of the disc and lifted so its tail just meets the disc's top arc (no overlap);
+    // the disc's left edge lines up with the arrow's left edge and its centre sits under the arrow's wing tip.
+    // Layout "E" (picked from side-by-side options): disc slightly right of the arrow's wing, drawn over its tail.
+    const float BadgeArrowScale = 0.43f, ArrowLift = 0f;
+    const float BX = 134, BY = 170, BR = 56;
+    static void BadgeArrow(Graphics g, Theme t)
+    {
+        var st = g.Save(); g.TranslateTransform(0, -ArrowLift);
+        Body(g, t, true, ArrowPath(BadgeArrowScale));
+        g.Restore(st);
+    }
 
     static GraphicsPath Scale(GraphicsPath p, float k)
     {
