@@ -1,0 +1,11 @@
+# Build scratch / OS junk
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local backups and test builds
+backups/
+*.zip
+!dist/*.zip
+cursors/*-Tilt*/
