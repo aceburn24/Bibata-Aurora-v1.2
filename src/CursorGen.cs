@@ -160,7 +160,7 @@ public static class CursorGen
     // Proportions measured from the reference: disc radius ~0.69 x arrow height, disc's left edge on the
     // arrow's left edge, disc centre under the arrow's wing tip, disc top touching the arrow's tail.
     const float BadgeArrowScale = 0.43f;
-    const float BX = 126, BY = 172, BR = 56;
+    const float BX = 112, BY = 170, BR = 56;   // nudged left/up: reads centred at real cursor size
     static void BadgeArrow(Graphics g, Theme t) { Body(g, t, true, ArrowPath(BadgeArrowScale)); }
 
     static GraphicsPath Scale(GraphicsPath p, float k)
