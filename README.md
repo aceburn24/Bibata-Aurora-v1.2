@@ -2,6 +2,9 @@
 
 # Bibata Aurora 1.2
 
+> ✨ **New: [Bibata Aurora 2](https://github.com/aceburn24/Bibata-Aurora-v2)** puts the aurora light inside the whole cursor, with a new
+> eclipse loader and a see-through magnifier. It installs side by side with this version.
+
 > The second Aurora set. Same look as [Bibata Aurora](https://github.com/aceburn24/Bibata-Aurora), with new loaders.
 > Both versions install side by side.
 
